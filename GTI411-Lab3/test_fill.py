@@ -2,16 +2,17 @@ import numpy as np
 import cv2
 import matplotlib.pyplot as plt
 
+import os
 import sys
 sys.setrecursionlimit(100000)
 
-
+ICI = os.path.dirname(os.path.abspath(__file__))
 
 boundary_color = np.array([255, 0, 0])
 # boundary_color = [0, 0, 0]
 fill_color = np.array([0, 255, 255])
 
-image = cv2.imread("images/test.png")
+image = cv2.imread(os.path.join(ICI, "images", "test.png"))
 image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 
 
