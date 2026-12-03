@@ -1,5 +1,7 @@
 # GTI411 - Lab 3 : Primitives, remplissage et soustraction de fond
 
+Laboratoire 3 du cours GTI411 (Imagerie numérique) — Automne 2026 (ÉTS).
+
 Tracé de primitives géométriques, remplissage de régions et soustraction d'arrière-plan en temps réel avec du traitement d'image classique (OpenCV / NumPy / PyQt5), sans apprentissage profond.
 
 - **Partie 1** : dessin de primitives à la souris (ligne avec Bresenham dans les 8 octants, cercle par point milieu, rectangle et ellipse) avec prévisualisation en direct.
